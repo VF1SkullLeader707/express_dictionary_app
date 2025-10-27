@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>Dictionary Lookup</title>
+
+  <!-- Google Font -->
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Our stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Our client JS -->
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="layout">
+    <header class="header">
+      <h1 class="title">Dictionary Lookup</h1>
+      <p class="tagline">Type an English word to see pronunciation and definitions.</p>
+    </header>
+
+    <section class="search-card" aria-labelledby="search-heading">
+      <h2 id="search-heading" class="visually-hidden">Search for a word</h2>
+
+      <form id="lookup-form" class="lookup-form">
+        <label for="word-input" class="input-label">Enter a word</label>
+
+        <div class="input-row">
+          <input
+            id="word-input"
+            class="text-input"
+            type="text"
+            placeholder="e.g. resilience"
+            aria-describedby="help-text"
+            required
+          />
+
+          <button
+            id="search-btn"
+            class="btn-submit"
+            type="submit"
+          >
+            Search
+          </button>
+        </div>
+
+        <p id="help-text" class="help-text">
+          Uses <span class="api-name">dictionaryapi.dev</span>
+        </p>
+      </form>
+
+      <!-- loading / error / results -->
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+
+      <div id="results" class="results" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-text">
+      Built for CSC317 ·
+      <a
+        class="footer-link"
+        href="https://github.com/VF1SkullLeader707/express_dictonary_app"
+        target="_blank"
+        rel="noopener noreferrer"
+      >View source on GitHub</a>
+    </p>
+  </footer>
+</body>
+</html>

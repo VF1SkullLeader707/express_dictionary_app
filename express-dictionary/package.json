@@ -1,0 +1,19 @@
+{
+  "name": "express-dictionary-app",
+  "version": "1.0.0",
+  "description": "Dictionary lookup app using Express.js and the Free Dictionary API",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js",
+    "serve": "node index.js"
+  },
+  "keywords": [],
+  "author": "Rigo Sosa",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
